@@ -2112,7 +2112,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           </HTTPSamplerProxy>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="1空闲生产环境-持仓订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="1空闲生产环境-持仓订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2166,7 +2166,7 @@ vars.put(&quot;loop_count_Loop1&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="2空闲生产环境-待处理/历史订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="2空闲生产环境-待处理/历史订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2218,7 +2218,7 @@ vars.put(&quot;loop_count_Loop2&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="3汇总的已平仓仓位(进出交易)事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="3汇总的已平仓仓位(进出交易)事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2275,7 +2275,7 @@ vars.put(&quot;loop_count_Loop3&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="4空闲生产-符号规格和实时报价事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="4空闲生产-符号规格和实时报价事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2329,7 +2329,7 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="5空闲生产-跨所有实例的账户级财务指标(权益:利润、利润率)事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="5空闲生产-跨所有实例的账户级财务指标(权益:利润、利润率)事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2360,7 +2360,7 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="6空闲生产-空闲生产环境-多维度聚合摘要(按实例、货币、组、风险、绩效)-事务控制器">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="6空闲生产-空闲生产环境-多维度聚合摘要(按实例、货币、组、风险、绩效)-事务控制器" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2391,7 +2391,7 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="7空闲生产-空闲生产环境-自定义统计聚合(SUM、AVG、MINMAX等)，支持可选分组事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="7空闲生产-空闲生产环境-自定义统计聚合(SUM、AVG、MINMAX等)，支持可选分组事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2436,7 +2436,7 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="8空闲生产-获取挂单订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="8空闲生产-获取挂单订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2489,7 +2489,7 @@ vars.put(&quot;loop_count_Loop5&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="9空闲生产-获取持仓订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="9空闲生产-获取持仓订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2548,7 +2548,7 @@ vars.put(&quot;loop_count_Loop6&quot;, String.valueOf(count + 1));</stringProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="获取历史订单" enabled="true">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="获取历史订单">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -2569,7 +2569,7 @@ if (count == 0) {
 vars.put(&quot;loop_count_Loop7&quot;, String.valueOf(count + 1));</stringProp>
             </BeanShellPreProcessor>
             <hashTree/>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境-获取历史" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境-获取历史">
               <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -2597,7 +2597,7 @@ vars.put(&quot;loop_count_Loop7&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="11空闲生产-获取用户信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="11空闲生产-获取用户信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2651,7 +2651,7 @@ vars.put(&quot;loop_count_Loop8&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="12空闲生产-获取群组信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="12空闲生产-获取群组信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2702,7 +2702,7 @@ vars.put(&quot;loop_count_Loop9&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="13空闲生产-获取货币信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="13空闲生产-获取货币信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2753,7 +2753,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="14空闲生产环境-获取服务器信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="14空闲生产环境-获取服务器信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2784,7 +2784,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="15空闲生产-获取归档账户事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="15空闲生产-获取归档账户事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2828,7 +2828,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境-充值/提现" enabled="true">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境-充值/提现">
             <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -2867,7 +2867,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="17空闲生产-修改杠杆事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="17空闲生产-修改杠杆事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2909,7 +2909,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="18空闲生产-重置密码事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="18空闲生产-重置密码事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2940,7 +2940,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           </HTTPSamplerProxy>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="19空闲生产-修改账户权限事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="19空闲生产-修改账户权限事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -2970,7 +2970,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           </HTTPSamplerProxy>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="20空闲生产-设置组权限事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="20空闲生产-设置组权限事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -3006,7 +3006,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境-设置品种交易模式" enabled="true">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境-设置品种交易模式">
             <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -3031,16 +3031,16 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           </HTTPSamplerProxy>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="22空闲生产-查询多个账户挂单订单- 备注意：有真实账号事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="22空闲生产-查询多个账户挂单订单- 备注意：有真实账号事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-持仓订单查询多个账户挂单订单- 备注意：有真实账号" enabled="true">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-持仓订单查询多个账户挂单订单- 备注意：有真实账号">
             <stringProp name="LoopController.loops">1</stringProp>
           </LoopController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境查询多个账户挂单订单" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境查询多个账户挂单订单-后面删除-因为MT5_2 不存在了" enabled="false">
               <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders</stringProp>
               <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
@@ -3103,6 +3103,65 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境查询多个账户挂单订单">
+              <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders</stringProp>
+              <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
+              <stringProp name="HTTPSampler.port">${port}</stringProp>
+              <stringProp name="HTTPSampler.protocol">http</stringProp>
+              <stringProp name="HTTPSampler.path">/crm20/list_pending_orders</stringProp>
+              <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+              <stringProp name="HTTPSampler.method">POST</stringProp>
+              <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+              <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+              <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                <collectionProp name="Arguments.arguments">
+                  <elementProp name="" elementType="HTTPArgument">
+                    <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                    <stringProp name="Argument.value">{&#xd;
+    &quot;accounts&quot;: [&#xd;
+        {&#xd;
+            &quot;instanceid&quot;: &quot;${mt5instanceid}&quot;,&#xd;
+            &quot;login&quot;: ${production account51}&#xd;
+        },&#xd;
+        {&#xd;
+            &quot;instanceid&quot;: &quot;${mt4instanceid}&quot;,&#xd;
+            &quot;login&quot;: ${production account41}&#xd;
+        }&#xd;
+    ],&#xd;
+    &quot;page&quot;: 1,&#xd;
+    &quot;page_size&quot;: 50,&#xd;
+    &quot;filters&quot;: {&#xd;
+        &quot;order_types&quot;: [&#xd;
+            2,&#xd;
+            3,&#xd;
+            4,&#xd;
+            5&#xd;
+        ],&#xd;
+        &quot;volume_lots&quot;: {&#xd;
+            &quot;condition&quot;: &quot;gte&quot;,&#xd;
+            &quot;value&quot;: 0.01&#xd;
+        }&#xd;
+    },&#xd;
+    &quot;sort_by&quot;: &quot;time_setup_utc_ms&quot;,&#xd;
+    &quot;sort_order&quot;: &quot;desc&quot;&#xd;
+}</stringProp>
+                    <stringProp name="Argument.metadata">=</stringProp>
+                  </elementProp>
+                </collectionProp>
+              </elementProp>
+            </HTTPSamplerProxy>
+            <hashTree>
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                <collectionProp name="Asserion.test_strings">
+                  <stringProp name="619047839">total_profit</stringProp>
+                </collectionProp>
+                <stringProp name="Assertion.custom_message"></stringProp>
+                <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                <boolProp name="Assertion.assume_success">false</boolProp>
+                <intProp name="Assertion.test_type">16</intProp>
+              </ResponseAssertion>
+              <hashTree/>
+            </hashTree>
           </hashTree>
         </hashTree>
         <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="23空闲生产-查询多个账户的当前持仓订单 备注意：有真实账号事务">
@@ -3110,11 +3169,11 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号" enabled="true">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号">
             <stringProp name="LoopController.loops">1</stringProp>
           </LoopController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="查询多个账户持仓订单" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="查询多个账户持仓订单-后面删除-因为MT5_2 不存在了" enabled="false">
               <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders</stringProp>
               <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
@@ -3176,9 +3235,68 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="查询多个账户持仓订单">
+              <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders
+含有真实账号-无操作只可插叙</stringProp>
+              <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
+              <stringProp name="HTTPSampler.port">${port}</stringProp>
+              <stringProp name="HTTPSampler.protocol">http</stringProp>
+              <stringProp name="HTTPSampler.path">/crm20/list_open_positions</stringProp>
+              <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+              <stringProp name="HTTPSampler.method">POST</stringProp>
+              <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+              <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+              <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                <collectionProp name="Arguments.arguments">
+                  <elementProp name="" elementType="HTTPArgument">
+                    <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                    <stringProp name="Argument.value">{&#xd;
+  &quot;accounts&quot;: [&#xd;
+    {&#xd;
+      &quot;instanceid&quot;: &quot;MT5_3&quot;,&#xd;
+      &quot;login&quot;: 201151665&#xd;
+    },&#xd;
+    {&#xd;
+      &quot;instanceid&quot;: &quot;${mt5instanceid}&quot;,&#xd;
+      &quot;login&quot;: ${production account51}&#xd;
+    },&#xd;
+	{&#xd;
+      &quot;instanceid&quot;: &quot;${mt4instanceid}&quot;,&#xd;
+      &quot;login&quot;: ${production account41}&#xd;
+    }&#xd;
+  ],&#xd;
+  &quot;page&quot;: 1,&#xd;
+  &quot;page_size&quot;: 50,&#xd;
+  &quot;filters&quot;: {&#xd;
+    &quot;order_types&quot;: [0, 1],&#xd;
+    &quot;volume_lots&quot;: {&#xd;
+      &quot;condition&quot;: &quot;gte&quot;,&#xd;
+      &quot;value&quot;: 0.0001&#xd;
+    }&#xd;
+  },&#xd;
+  &quot;sort_by&quot;: &quot;open_time_utc_ms&quot;,&#xd;
+  &quot;sort_order&quot;: &quot;desc&quot;&#xd;
+}</stringProp>
+                    <stringProp name="Argument.metadata">=</stringProp>
+                  </elementProp>
+                </collectionProp>
+              </elementProp>
+            </HTTPSamplerProxy>
+            <hashTree>
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                <collectionProp name="Asserion.test_strings">
+                  <stringProp name="619047839">total_profit</stringProp>
+                </collectionProp>
+                <stringProp name="Assertion.custom_message"></stringProp>
+                <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                <boolProp name="Assertion.assume_success">false</boolProp>
+                <intProp name="Assertion.test_type">16</intProp>
+              </ResponseAssertion>
+              <hashTree/>
+            </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="24空闲生产-22-查询多个账户的当前持仓订单 备注意：有真实账号事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="24空闲生产-22-查询多个账户的当前持仓订单 备注意：有真实账号事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -3250,7 +3368,7 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="25空闲生产-查询多个账户的当前持仓订单 备注意：有真实账号事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="25空闲生产-查询多个账户的当前持仓订单 备注意：有真实账号事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
@@ -3909,7 +4027,7 @@ if (count == 0) {
 vars.put(&quot;loop_count_Loop1&quot;, String.valueOf(count + 1));</stringProp>
             </BeanShellPreProcessor>
             <hashTree/>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-持仓订单  ${__time(yyyy-MM-dd-HH:mm:ss.SSS)}" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-持仓订单  ${__time(yyyy-MM-dd-HH:mm:ss.SSS)}">
               <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -3936,12 +4054,12 @@ vars.put(&quot;loop_count_Loop1&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="2真实生产环境-待处理/历史订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="2真实生产环境-待处理/历史订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-待处理/历史订单">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-待处理/历史订单" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -3988,12 +4106,12 @@ vars.put(&quot;loop_count_Loop2&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="3真实生产环境-汇总的已平仓仓位(进出交易)事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="3真实生产环境-汇总的已平仓仓位(进出交易)事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-汇总的已平仓仓位(进出交易)">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-汇总的已平仓仓位(进出交易)" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4053,12 +4171,12 @@ vars.put(&quot;loop_count_Loop3&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="4真实生产环境-符号规格和实时报价事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="4真实生产环境-符号规格和实时报价事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-符号规格和实时报价">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-符号规格和实时报价" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4107,12 +4225,12 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="5真实生产环境-跨所有实例的账户级财务指标(权益:利润、利润率)事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="5真实生产环境-跨所有实例的账户级财务指标(权益:利润、利润率)事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-跨所有实例的账户级财务指标(权益:利润、利润率)11111111111">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-跨所有实例的账户级财务指标(权益:利润、利润率)11111111111" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4138,12 +4256,12 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="6真实生产环境-多维度聚合摘要(按实例、货币、组、风险、绩效)事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="6真实生产环境-多维度聚合摘要(按实例、货币、组、风险、绩效)事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-多维度聚合摘要(按实例、货币、组、风险、绩效)">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-多维度聚合摘要(按实例、货币、组、风险、绩效)" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4169,12 +4287,12 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="7真实生产环境-自定义统计聚合(SUM、AVG、MINMAX等)，支持可选分组事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="7真实生产环境-自定义统计聚合(SUM、AVG、MINMAX等)，支持可选分组事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-自定义统计聚合(SUM、AVG、MINMAX等)，支持可选分组">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-自定义统计聚合(SUM、AVG、MINMAX等)，支持可选分组" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4214,12 +4332,12 @@ vars.put(&quot;loop_count_Loop4&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="8真实生产环境-获取挂单订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="8真实生产环境-获取挂单订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取挂单订单">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取挂单订单" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4267,12 +4385,12 @@ vars.put(&quot;loop_count_Loop5&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="9真实生产环境-获取持仓订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="9真实生产环境-获取持仓订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取持仓订单">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取持仓订单" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4321,12 +4439,12 @@ vars.put(&quot;loop_count_Loop6&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="10真实生产环境-获取历史订单事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="10真实生产环境-获取历史订单事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取历史订单">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取历史订单" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4375,12 +4493,12 @@ vars.put(&quot;loop_count_Loop7&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="11真实生产环境-获取用户信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="11真实生产环境-获取用户信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取用户信息">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取用户信息" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4429,12 +4547,12 @@ vars.put(&quot;loop_count_Loop8&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="12真实生产环境-获取群组信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="12真实生产环境-获取群组信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取群组信息">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取群组信息" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4480,12 +4598,12 @@ vars.put(&quot;loop_count_Loop9&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="13真实生产环境-获取货币信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="13真实生产环境-获取货币信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取货币信息">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="真实生产环境-获取货币信息" enabled="true">
             <stringProp name="LoopController.loops">2</stringProp>
           </LoopController>
           <hashTree>
@@ -4531,12 +4649,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="14真实生产环境-获取服务器信息事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="14真实生产环境-获取服务器信息事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-获取服务器信息">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-获取服务器信息" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4562,12 +4680,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="15真实生产环境-获取归档账户事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="15真实生产环境-获取归档账户事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-获取归档账户">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-获取归档账户" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4601,12 +4719,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="16真实生产环境-充值/提现事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="16真实生产环境-充值/提现事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-充值/提现">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-充值/提现" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4643,12 +4761,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="17真实生产环境-修改杠杆--修改事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="17真实生产环境-修改杠杆--修改事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-修改杠杆--修改">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-修改杠杆--修改" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4686,12 +4804,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             <hashTree/>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="18真实生产环境-重置密码事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="18真实生产环境-重置密码事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-重置密码">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-重置密码" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4717,12 +4835,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           </HTTPSamplerProxy>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="19真实生产环境-修改账户权限事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="19真实生产环境-修改账户权限事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-修改账户权限">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-修改账户权限" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4747,12 +4865,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           </HTTPSamplerProxy>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="20真实生产环境-设置组权限事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="20真实生产环境-设置组权限事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-设置组权限">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-设置组权限" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4778,12 +4896,12 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           </HTTPSamplerProxy>
           <hashTree/>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="21真实生产环境-设置品种交易模式事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="21真实生产环境-设置品种交易模式事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-设置品种交易模式">
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="真实生产环境-设置品种交易模式" enabled="true">
             <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
             <stringProp name="HTTPSampler.port">${port}</stringProp>
             <stringProp name="HTTPSampler.protocol">http</stringProp>
@@ -4813,13 +4931,13 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-持仓订单查询多个账户挂单订单- 备注意：有真实账号" enabled="true">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-持仓订单查询多个账户挂单订单- 备注意：有真实账号">
             <stringProp name="LoopController.loops">1</stringProp>
           </LoopController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境查询多个账户挂单订单" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="空闲生产环境查询多个账户挂单订单">
               <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders</stringProp>
-              <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
+              <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.protocol">http</stringProp>
               <stringProp name="HTTPSampler.path">/crm20/list_pending_orders</stringProp>
@@ -4833,10 +4951,6 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
                     <boolProp name="HTTPArgument.always_encode">false</boolProp>
                     <stringProp name="Argument.value">{&#xd;
     &quot;accounts&quot;: [&#xd;
-        {&#xd;
-            &quot;instanceid&quot;: &quot;MT5_2&quot;,&#xd;
-            &quot;login&quot;: 109950000&#xd;
-        },&#xd;
         {&#xd;
             &quot;instanceid&quot;: &quot;${mt5instanceid}&quot;,&#xd;
             &quot;login&quot;: ${production account51}&#xd;
@@ -4882,18 +4996,18 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="23空闲生产-查询多个账户的当前持仓订单 备注意：有真实账号事务" enabled="true">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="23空闲生产-查询多个账户的当前持仓订单 备注意：有真实账号事务">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号" enabled="true">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号">
             <stringProp name="LoopController.loops">1</stringProp>
           </LoopController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="查询多个账户持仓订单" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="查询多个账户持仓订单">
               <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders</stringProp>
-              <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
+              <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.protocol">http</stringProp>
               <stringProp name="HTTPSampler.path">/crm20/list_open_positions</stringProp>
@@ -4907,10 +5021,6 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
                     <boolProp name="HTTPArgument.always_encode">false</boolProp>
                     <stringProp name="Argument.value">{&#xd;
   &quot;accounts&quot;: [&#xd;
-     {&#xd;
-      &quot;instanceid&quot;: &quot;MT5_2&quot;,&#xd;
-      &quot;login&quot;: 109950000&#xd;
-    },&#xd;
     {&#xd;
       &quot;instanceid&quot;: &quot;MT5_3&quot;,&#xd;
       &quot;login&quot;: 201151665&#xd;
@@ -4955,18 +5065,18 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="24空闲生产-22-查询多个账户的当前持仓订单 备注意：有真实账号事务" enabled="true">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="24空闲生产-22-查询多个账户的当前持仓订单 备注意：有真实账号事务">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="22空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号" enabled="true">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="22空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号">
             <stringProp name="LoopController.loops">1</stringProp>
           </LoopController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="22交易大赛-批量查询账户资金信息事务" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="22交易大赛-批量查询账户资金信息事务">
               <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders</stringProp>
-              <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
+              <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.protocol">http</stringProp>
               <stringProp name="HTTPSampler.path">/contest/accounts/query</stringProp>
@@ -5027,18 +5137,18 @@ vars.put(&quot;loop_count_Loop10&quot;, String.valueOf(count + 1));</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="25空闲生产-查询多个账户的当前持仓订单 备注意：有真实账号事务">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="25空闲生产-查询多个账户的当前持仓订单 备注意：有真实账号事务" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">true</boolProp>
         </TransactionController>
         <hashTree>
-          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="23空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号" enabled="true">
+          <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="23空闲生产环境-生产环境-查询多个账户的当前持仓订单 备注意：有真实账号">
             <stringProp name="LoopController.loops">1</stringProp>
           </LoopController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="23交易大赛-批量查询完全关闭持仓生命周期" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="23交易大赛-批量查询完全关闭持仓生命周期">
               <stringProp name="TestPlan.comments">http://13.214.249.50:8080/crm20/list_pending_orders</stringProp>
-              <stringProp name="HTTPSampler.domain">${free production environment}</stringProp>
+              <stringProp name="HTTPSampler.domain">${production environment}</stringProp>
               <stringProp name="HTTPSampler.port">${port}</stringProp>
               <stringProp name="HTTPSampler.protocol">http</stringProp>
               <stringProp name="HTTPSampler.path">/contest/positions/history/query</stringProp>
@@ -40794,7 +40904,7 @@ log.info(report)
         </ResultCollector>
         <hashTree/>
       </hashTree>
-      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="聚合报告">
+      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="聚合报告" enabled="true">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
@@ -40831,7 +40941,7 @@ log.info(report)
         <stringProp name="filename">D:\softer\git仓库\mercury2.0-202603111956\Middleware-API-Automation-for-Real-Production-and-Idle-Production\result\jtl\TestReport_2026-10-22_05-53-07_ReportSafe.jtl</stringProp>
       </ResultCollector>
       <hashTree/>
-      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="查看结果树">
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="查看结果树" enabled="true">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
