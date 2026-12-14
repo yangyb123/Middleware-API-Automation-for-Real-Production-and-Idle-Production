@@ -295,9 +295,9 @@
           </elementProp>
           <elementProp name="production account51" elementType="Argument">
             <stringProp name="Argument.name">production account51</stringProp>
-            <stringProp name="Argument.value">784578</stringProp>
+            <stringProp name="Argument.value">797460</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
-            <stringProp name="Argument.desc">-空闲和生产数据  123456Aa.</stringProp>
+            <stringProp name="Argument.desc">-空闲和生产数据  123456Aa.  原来是 784578---》  797460</stringProp>
           </elementProp>
           <elementProp name="production account41" elementType="Argument">
             <stringProp name="Argument.name">production account41</stringProp>
@@ -40906,7 +40906,7 @@ log.info(report)
         </ResultCollector>
         <hashTree/>
       </hashTree>
-      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="聚合报告">
+      <ResultCollector guiclass="StatVisualizer" testclass="ResultCollector" testname="聚合报告" enabled="true">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
